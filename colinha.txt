@@ -1,0 +1,16 @@
+function renda(){
+    let renda = Number(document.getElementById("renda").value);
+    let inf =document.getElementById ("inf");
+    let resultado;
+    if (renda <5000) {
+        inf.innerText = "voce esta isento"
+    }
+
+    if ((renda>=5000) && (renda<=8000)) {
+        resultado = renda * 0.05; 
+        inf.innerText = "voce vai pagar " + resultado + "R$";
+    }
+    if (renda>8000) {
+        resultado = renda * 0.1;
+        inf.innerText = "voce vai pagar" + resultado + "R$";
+    }
